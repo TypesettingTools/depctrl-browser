@@ -7,14 +7,14 @@
     "description": "A second brain for timers.",
     "channels": {
       "main": {
-        "version": "2.0.2",
-        "released": "2025-07-12",
+        "version": "2.0.3",
+        "released": "2026-12-08",
         "default": true,
         "files": [
           {
             "name": ".moon",
             "url": "https://raw.githubusercontent.com/PhosCity/Aegisub-Scripts/main/macros/phos.TimingAssistant.moon",
-            "sha1": "c8bd124240c0e3fcfc6b7816772693a76808a18f",
+            "sha1": "843ee4debce873639f10af68ebd37787fafc60ef",
             "_validHash": true
           }
         ],
@@ -35,12 +35,12 @@
       ]
     },
     "_validHash": true,
-    "_defaultVersion": "2.0.2",
+    "_defaultVersion": "2.0.3",
     "_scriptData": {
       "name": "Timing Assistant",
       "description": "A second brain for timers.",
       "author": "PhosCity",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "namespace": "phos.TimingAssistant",
       "_feedData": {
         "feed": "https://raw.githubusercontent.com/PhosCity/Aegisub-Scripts/main/DependencyControl.json"
@@ -48,7 +48,7 @@
     },
     "_feedName": "PhosCity's Aegisub Scripts",
     "_feedIdentifier": "8fe234d",
-    "_fetchTime": 1796531369489,
+    "_fetchTime": 1796729437292,
     "_sourceUrl": "https://raw.githubusercontent.com/PhosCity/Aegisub-Scripts/main/DependencyControl.json",
     "_namespace": "phos.TimingAssistant"
   }
